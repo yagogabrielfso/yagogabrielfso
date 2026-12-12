@@ -32,14 +32,5 @@ IA:	Claude, Ollama, LLMs comerciais e locais, roteamento entre modelos
 
 Tenho dedicado parte dos meus estudos à engenharia de software, arquitetura de sistemas e aplicação de inteligência artificial no desenvolvimento de soluções reais, buscando aprimorar continuamente minhas decisões técnicas e práticas de desenvolvimento.
 
-
-
-- [orders-event-driven-dotnet](https://github.com/yagogabrielfso/orders-event-driven-dotnet): pedidos entre dois serviços via Kafka, com outbox, consumidor idempotente e tracing distribuído
-- [support-ai-assistant](https://github.com/yagogabrielfso/support-ai-assistant): assistente de atendimento com RAG e function calling usando Microsoft.Extensions.AI, front em Angular
-- [high-performance-api](https://github.com/yagogabrielfso/high-performance-api): API de catálogo com cache em duas camadas, paginação por cursor, resiliência nas chamadas externas e duas réplicas atrás de um balanceador
-- [async-import-pipeline](https://github.com/yagogabrielfso/async-import-pipeline): importador de CSV com Channels, IAsyncEnumerable, pipeline de etapas com delegates e relatórios em LINQ
-- [ged-multitenant-api](https://github.com/yagogabrielfso/ged-multitenant-api): GED multi-tenant com isolamento por tenant via OIDC, concorrência otimista e CQRS leve (EF Core + Dapper)
-- [csharp-design-patterns](https://github.com/yagogabrielfso/csharp-design-patterns): padrões GoF aplicados a casos de e-commerce, com testes
-
 ### Contato
 yago.francaoliver@gmail.com
