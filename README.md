@@ -3,7 +3,7 @@
 
 Desenvolvedor Backend .NET com 10 anos de experiência em C# e .NET, sempre em sistemas regulados e críticos: saúde suplementar e previdência pública (RPPS).
 
-###🏥 Experiência
+### 🏥 Experiência
 Saúde suplementar · Unimed FESP (squad de integração)
 Integração no ecossistema Unimed: desenvolvi e mantive APIs REST multi-tenant em .NET 8 e .NET 10 que conectam os sistemas da Federação a cerca de 40 Unimeds singulares, publicadas e monitoradas no Sensedia API Management, com mais de 150 mil requisições por dia.
 De monólito WCF para microsserviços: participei da migração de cerca de 28 módulos dos sistemas satélite, saindo de serviços WCF/SOAP acoplados para microsserviços REST independentes, conteinerizados e com deploy próprio. A migração preservou contratos, DTOs e regras de negócio, sem quebrar os consumidores.
@@ -19,7 +19,7 @@ Benefícios previdenciários, perícia médica, prova de vida e integração com
 Entregas completas, do levantamento de requisitos à implantação em produção, e integração com APIs externas da gestão previdenciária pública.
 
 
-###🛠️ Stack
+### 🛠️ Stack
 Backend:	C#, .NET 10, .NET 8, ASP.NET Core, Minimal API, EF Core, Dapper, MediatR, FluentValidation
 Arquitetura:	DDD, CQRS, Clean Architecture, SOLID, Design Patterns, microsserviços, multi-tenancy
 Integração:	REST, GraphQL, RabbitMQ, Sensedia API Management
